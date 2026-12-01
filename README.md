@@ -79,7 +79,7 @@
 | **[BAG (`app.bag.work`)](https://app.bag.work/)** | Internships, entry-level roles & employer challenges | Complete the gamified experience modules; local startups and tech firms actively scout junior talent here. |
 | **[Right Seat (`rightseat.rw`)](https://rightseat.rw/)** | Vetted corporate, NGO & tech roles | Create your candidate profile early so recruiters can match you to unadvertised client openings. |
 | **Local Job Portals** | Broad daily listings across Kigali | Check **[Job in Rwanda](https://www.jobinrwanda.com/)**, **[Great Rwanda Jobs](https://greatrwandajobs.com/)**, and **[Umurimo](https://umurimo.com/)** every morning. |
-| **Embassy & Dev Portals** | Fellowships, IT support & paid internships | Check the career pages of the **US, German (GIZ), British, EU, and Japanese embassies** in Kigali—local portals post direct calls rarely syndicated to LinkedIn. |
+| **Embassy & Dev Portals** | Fellowships, IT support & paid internships | Check the career pages of the **US, German (GIZ), British, EU, and Japanese embassies** in Kigali, local portals post direct calls rarely syndicated to LinkedIn. |
 | **[LinkedIn Jobs](https://www.linkedin.com/jobs/)** | Startups, remote EMEA roles & recruiter outreach | Set alerts for **Location: Kigali / Rwanda**, filter by **Experience: Internship & Entry Level**, and select **Date Posted: Past 24 hours** to apply early. |
 
 ---
