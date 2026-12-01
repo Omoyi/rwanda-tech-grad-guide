@@ -3,7 +3,7 @@
 > **A practical, step-by-step playbook for fresh IT and Software Engineering graduates in Rwanda to build proof of work, stand out to recruiters, and land their first tech role.**
 > To Anne from AUCA who asked me to send her links and opportunities, hope this will be a great help!
 
-[![Made for Rwanda Tech](https://img.shields.io/badge/Focus-Rwanda%20Tech%20Ecosystem-00A1DE?style=flat-square)](#)
+[![Made for Rwanda Tech Graduates](https://img.shields.io/badge/Focus-Rwanda%20Tech%20Ecosystem-00A1DE?style=flat-square)](#)
 [![Target Audience](https://img.shields.io/badge/Audience-IT%20%26%20SENG%20Graduates-20603D?style=flat-square)](#)
 [![Contributions Welcome](https://img.shields.io/badge/Contributions-Welcome-FAD201?style=flat-square)](#-contributing--sharing)
 
@@ -15,8 +15,8 @@
 - [Phase 3: Master Your Pitch & Interview Readiness](#-phase-3-master-your-pitch--interview-readiness)
 - [Phase 4: Execute a Multi-Channel Rwandan Job Hunt](#-phase-4-execute-a-multi-channel-rwandan-job-hunt)
 - [Phase 5: Get in the Room & Take Strategic Stepping Stones](#-phase-5-get-in-the-room--take-strategic-stepping-stones)
-- [📅 Weekly Execution Routine](#-weekly-execution-routine)
-- [🤝 Contributing & Sharing](#-contributing--sharing)
+- [Weekly Execution Routine](#-weekly-execution-routine)
+- [Contributing & Sharing](#-contributing--sharing)
 
 ---
 
