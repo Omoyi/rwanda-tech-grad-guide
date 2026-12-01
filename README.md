@@ -26,11 +26,11 @@
 ### 1. Upgrade Your GitHub & Live Portfolio
 * [ ] **Pin 3–4 standout repositories:** Move beyond basic school assignments. Include a clean `README.md` with architecture diagrams, setup steps, and screenshots.
 * [ ] **Deploy everything live:** Recruiters rarely clone repos to run them locally. Host frontends on **Vercel** or **Netlify** and backends/databases on free tiers (**Render**, **Railway**, **Supabase**, or **Neon**) so anyone can test your work with one click.
-* [ ] **Solve a local Rwandan problem:** Build projects tailored to the local context—such as a Kinyarwanda NLP utility, a mobile money/payment API sandbox integration, or an inventory tracker for Kigali SMEs.
+* [ ] **Solve a local Rwandan problem:** Build projects tailored to the local context such as a mobile money/payment API sandbox integration, or an inventory tracker for Kigali SMEs.
 
 ### 2. Gain Simulated & Certified Experience Between Applications
 * [ ] **Forage Virtual Job Simulations:** Complete free, self-paced simulations from global companies (AWS, JPMorgan, Accenture, etc.) on [The Forage](https://www.theforage.com/). Add completed simulations to your CV and LinkedIn under *Projects* or *Certifications*.
-* [ ] **Mastercard Foundation & Local Ecosystem Programs:** Enroll in vetted upskilling tracks—such as **ALX Africa**, **Digital Africa**, or **Rwanda ICT Chamber** initiatives (*TechUpSkill*, *kLab* programs)—to gain structured mentorship, cloud certifications, and peer accountability.
+* [ ] **Mastercard Foundation & Local Ecosystem Programs:** Enroll in vetted upskilling free tracks such as **Digital Africa**, **Google Skills**, or **IBM Skills program** to gain structured mentorship, cloud certifications, and peer accountability.
 * [ ] **Contribute to Open Source:** Fix small bugs or improve documentation in active repositories to prove you can navigate existing codebases and collaborate via Git pull requests.
 
 ---
@@ -41,18 +41,18 @@
 ### 1. Engineer a High-Impact CV (1–2 Pages Max)
 * [ ] **Lead with Skills & Projects:** If you lack formal work experience, place **Technical Skills** (Languages, Frameworks, Databases, Cloud/DevOps) and **Projects** *above* your Education.
 * [ ] **Use the `Action + Tech + Metric` formula:**
-  * ❌ *Weak:* "Worked on a student management system."
-  * ✅ *Strong:* "Built a RESTful API using Spring Boot and PostgreSQL that reduced query response times by 35% for 200+ test users."
+  *  *Weak:* "Worked on a student management system."
+  *  *Strong:* "Built a RESTful API using Spring Boot and PostgreSQL that reduced query response times by 35% for 200+ test users."
 * [ ] **Make links clickable:** Put your phone number, email, GitHub, Live Portfolio, and LinkedIn cleanly in the header.
 
 ### 2. Write Tailored Statements of Purpose (SOP) & Cover Letters
-* [ ] **Sell value, not need:** Focus on how your specific tech stack and project experience solve the company's engineering bottlenecks.
-* [ ] **Customize the opening hook:** Reference a specific product, tech stack, or recent milestone of the Rwandan company or embassy program you are applying to.
+* [ ] **Sell value:** Focus on how your specific tech stack and project experience solve the company's engineering bottlenecks.
+* [ ] **Customize the opening hook:** Reference a specific product, tech stack, or recent milestone of the company or program you are applying to.
 
 ---
 
-## 🎤 Phase 3: Master Your Pitch & Interview Readiness
-*Technical skills get you shortlisted; clear communication gets you hired.*
+##  Phase 3: Master Your Pitch & Interview Readiness
+*Technical skills get you shortlisted but clear communication will get you hired.*
 
 ### 1. The "Mirror Exercise" & 60-Second Pitch
 * [ ] **Practice out loud in front of a mirror:** Record yourself answering *"Tell me about yourself"* in under 60 seconds using this structure:
@@ -71,7 +71,7 @@
 
 ---
 
-## 🔍 Phase 4: Execute a Multi-Channel Rwandan Job Hunt
+## 🔍 Phase 4: Execute a Multi-Channel Job Hunt
 *Don't rely solely on global job boards. In Rwanda, local platforms and direct portals carry the freshest, uncrowded opportunities.*
 
 | Platform / Channel | Best For | Actionable Strategy |
@@ -88,11 +88,12 @@
 *Many tech jobs in Kigali are filled through networks and referrals before a job description is ever published.*
 
 ### 1. Say "Yes" to Strategic Unpaid Internships
-* **Don't let pride block your entry:** If an internship is unpaid—or offers only a transport stipend—take it **provided the company is legitimate, reputable, and offers real engineering mentorship** (e.g., established software houses, banks, telecoms, or recognized tech hubs).
+* **Don't let pride block your entry:** If an internship is unpaid or offers only a transport stipend, take it **provided the company is legitimate, reputable, and offers real engineering mentorship** (e.g., established software houses, banks, telecoms, or recognized tech hubs).
 * **Follow the 3-Month Rule:** Treat it as a paid-in-experience bootcamp. Absorb their Git workflows, ask for code reviews, ship features, and use that real-world experience to transition into a paid junior role within 3 to 6 months.
 
 ### 2. Show Up at Free Summits, Hubs & Meetups
-* **Attend major Kigali tech gatherings:** Register early for free passes to **Africa's Business Heroes (ABH) Summit**, **Transform Africa**, **Hanga Pitchfest**, and community events at **Norrsken House Kigali** and **kLab**.
+* **Attend major Kigali tech gatherings:** Register early for free passes to **Google Developer Events, 
+Innlovate4DigiJobs, Africa's Business Heroes (ABH) Summit**, **Transform Africa**, **Hanga Pitchfest**, and community events at **Norrsken House Kigali** and **kLab**.
 * **Network with intent:** Never walk up to founders handing out CVs asking for a job. Ask thoughtful questions about their product or tech stack, connect on LinkedIn the same evening with a personalized note referencing your conversation, and follow up a week later.
 
 ---
@@ -101,9 +102,9 @@
 
 | Day | Focus Area |
 | :--- | :--- |
-| **Monday – Wednesday** | Tailor and submit **3–5 targeted applications** + spend **1 hour** building/deploying portfolio projects. |
+| **Monday – Wednesday** | Tailor and submit **3 targeted applications** + spend **1 hour** building/deploying portfolio projects. |
 | **Thursday** | Complete **1 Forage module or course unit** + send **2 personalized LinkedIn messages** to Kigali engineers or recruiters for a 15-minute virtual chat. |
-| **Friday** | Practice your **60-second mirror pitch** + scan **embassy and local portals** for weekend-closing deadlines. |
+| **Friday** | Practice your **60-second mirror pitch** + scan **Job local portals** for weekend-closing deadlines. |
 
 ---
 
